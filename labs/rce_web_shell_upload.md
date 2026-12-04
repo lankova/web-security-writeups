@@ -17,6 +17,7 @@ The goal of this lab is to exploit a file upload vulnerability to execute arbitr
 Create a new file on your computer named `exploit.php` containing the following PHP code:
 ```php
 <?php echo file_get_contents('/home/carlos/secret'); ?>
+```
 
 ### Step 3: Bypass Validation and Upload the Payload
 In Burp, find the POST /my-account/avatar request and send it to Repeater.
